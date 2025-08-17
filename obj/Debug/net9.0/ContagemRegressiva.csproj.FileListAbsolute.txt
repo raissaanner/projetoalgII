@@ -1,0 +1,14 @@
+C:\Disciplina AlgI.cs\ContagemRegressiva\bin\Debug\net9.0\ContagemRegressiva.exe
+C:\Disciplina AlgI.cs\ContagemRegressiva\bin\Debug\net9.0\ContagemRegressiva.deps.json
+C:\Disciplina AlgI.cs\ContagemRegressiva\bin\Debug\net9.0\ContagemRegressiva.runtimeconfig.json
+C:\Disciplina AlgI.cs\ContagemRegressiva\bin\Debug\net9.0\ContagemRegressiva.dll
+C:\Disciplina AlgI.cs\ContagemRegressiva\bin\Debug\net9.0\ContagemRegressiva.pdb
+C:\Disciplina AlgI.cs\ContagemRegressiva\obj\Debug\net9.0\ContagemRegressiva.GeneratedMSBuildEditorConfig.editorconfig
+C:\Disciplina AlgI.cs\ContagemRegressiva\obj\Debug\net9.0\ContagemRegressiva.AssemblyInfoInputs.cache
+C:\Disciplina AlgI.cs\ContagemRegressiva\obj\Debug\net9.0\ContagemRegressiva.AssemblyInfo.cs
+C:\Disciplina AlgI.cs\ContagemRegressiva\obj\Debug\net9.0\ContagemRegressiva.csproj.CoreCompileInputs.cache
+C:\Disciplina AlgI.cs\ContagemRegressiva\obj\Debug\net9.0\ContagemRegressiva.dll
+C:\Disciplina AlgI.cs\ContagemRegressiva\obj\Debug\net9.0\refint\ContagemRegressiva.dll
+C:\Disciplina AlgI.cs\ContagemRegressiva\obj\Debug\net9.0\ContagemRegressiva.pdb
+C:\Disciplina AlgI.cs\ContagemRegressiva\obj\Debug\net9.0\ContagemRegressiva.genruntimeconfig.cache
+C:\Disciplina AlgI.cs\ContagemRegressiva\obj\Debug\net9.0\ref\ContagemRegressiva.dll
